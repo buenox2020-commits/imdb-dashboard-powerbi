@@ -30,3 +30,6 @@ Este projeto consiste num painel interativo desenvolvido em **Power BI** para an
 ---
 
 *Projeto desenvolvido por **Davi Teles de Araujo Bueno** como parte do portfólio de Ciência de Dados e Machine Learning.*
+<img width="1316" height="731" alt="image" src="https://github.com/user-attachments/assets/ad7104b8-ec65-4f3e-b80a-648976e1da17" />
+<img width="1343" height="736" alt="image" src="https://github.com/user-attachments/assets/ac254492-dfbf-4b79-ac23-c1af69752983" />
+
